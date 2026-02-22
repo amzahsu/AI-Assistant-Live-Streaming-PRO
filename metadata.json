@@ -1,0 +1,5 @@
+{
+  "name": "AI Assistant Live Streaming Pro",
+  "description": "Professional AI-powered live streaming assistant with Gemini Pro, user memory, and TTS integration.",
+  "requestFramePermissions": ["microphone"]
+}
